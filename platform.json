@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "profile": "web",
+  "capabilities": [
+    "cards"
+  ],
+  "parameters": {},
+  "exceptions": []
+}
